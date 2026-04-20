@@ -1,0 +1,15 @@
+.gradle/
+build/
+.cxx/
+.idea/
+*.iml
+local.properties
+.DS_Store
+
+# JetBrains / Android Studio local caches
+.kotlin/
+captures/
+output.json
+
+# OS
+Thumbs.db
